@@ -1,0 +1,13 @@
+@echo off
+echo Starting FitCoach AI Platform...
+
+echo Starting Node.js Backend...
+start "Node.js Backend" cmd /k "npm run dev"
+
+echo Starting Python RAG Backend...
+start "Python RAG Backend" cmd /k ".\venv\Scripts\python rag_backend\main.py"
+
+echo Starting React Frontend...
+start "React Frontend" cmd /k "npm run client:dev"
+
+echo All services are starting in separate windows!

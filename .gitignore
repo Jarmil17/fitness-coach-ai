@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+client/node_modules/
+venv/
+.venv/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+!client/.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+
+# Build outputs and caches
+dist/
+client/dist/
+build/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# Local/editor files
+.vscode/
+.idea/
+.nx/
+nacm-platform/.nx/
+.DS_Store
+Thumbs.db
+
+# Runtime uploads and generated indexes
+uploads/
+rag_backend/uploads/
+faiss_index_*/
+rag_backend/faiss_index_*/
+DATA/
+
+# Data/model artifacts
+*.csv
+*.pkl
+*.joblib
+*.h5
+*.onnx
+*.pt
+*.pth

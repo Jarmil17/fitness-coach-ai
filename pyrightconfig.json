@@ -1,0 +1,12 @@
+{
+    "venvPath": "c:\\Users\\DELL\\Desktop\\AI-coach",
+    "venv": "venv",
+    "pythonVersion": "3.12",
+    "extraPaths": [
+        "rag_backend"
+    ],
+    "include": [
+        ".",
+        "rag_backend"
+    ]
+}

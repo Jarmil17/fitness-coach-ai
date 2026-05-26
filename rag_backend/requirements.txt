@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+langchain
+langchain-groq
+langchain-community
+langchain-huggingface
+langchain-text-splitters
+faiss-cpu
+pymupdf
+sentence-transformers
+python-dotenv
+pandas
+numpy
+requests
+beautifulsoup4
+lxml
